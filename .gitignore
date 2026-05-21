@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+runs/kfold_train/
+data/folds/file_paths.txt
+data/folds/split_*/
